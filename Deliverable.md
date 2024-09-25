@@ -27,7 +27,7 @@ The scope of this project includes developing two main sections: one for end-use
 ## 3. Class Diagram
 Below is the class diagram that represents the core business models of Zuca Store, focusing on the relationships between models such as `Garment`, `Order`, `User`, and `Playlist`.
 
-![WhatsApp Image 2024-07-29 at 10 58 26 (1)](https://github.com/user-attachments/assets/7c1eaf84-b6fc-4e49-b8a1-1b78538d8ad7)
+![](https://github.com/SeBasT1fake/ProyectoPeliculas/blob/main/Untitled%20Diagram.jpg)
 
 **Main Classes:**
 - **User:** Represents customers and administrators, managing user roles, authentication, and user-specific data such as orders.
