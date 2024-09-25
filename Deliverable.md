@@ -1,7 +1,9 @@
 # Deliverable #1 – MVC Architecture
 
 ## 1. Team Logo
-![Team Logo](path_to_your_logo_image)  
+![WhatsApp Image 2024-09-24 at 11 50 55](https://github.com/user-attachments/assets/42b944b8-411e-4551-8416-315714dd95f5)
+![WhatsApp Image 2024-09-24 at 11 50 56](https://github.com/user-attachments/assets/bb6b3115-f8b1-46e0-98b1-925f1fd9c69c)
+
 *Zuca Store Team*
 
 Our team identity is represented by the logo above. It symbolizes the spirit of our project, focusing on the creation of an efficient and user-friendly clothing store application. Just as clothing is a statement of personal style, our project reflects our team's creativity and organization.
@@ -25,7 +27,7 @@ The scope of this project includes developing two main sections: one for end-use
 ## 3. Class Diagram
 Below is the class diagram that represents the core business models of Zuca Store, focusing on the relationships between models such as `Garment`, `Order`, `User`, and `Playlist`.
 
-![Class Diagram](path_to_class_diagram_image)
+![WhatsApp Image 2024-07-29 at 10 58 26 (1)](https://github.com/user-attachments/assets/7c1eaf84-b6fc-4e49-b8a1-1b78538d8ad7)
 
 **Main Classes:**
 - **User:** Represents customers and administrators, managing user roles, authentication, and user-specific data such as orders.
@@ -38,7 +40,8 @@ Below is the class diagram that represents the core business models of Zuca Stor
 ## 4. Architecture Diagram
 The diagram below illustrates the MVC architecture for Zuca Store, showing the interaction between the client, server, and the database.
 
-![Architecture Diagram](path_to_architecture_diagram_image)
+![diagramazuca drawio](https://github.com/user-attachments/assets/a6c36116-90d6-46bb-bd0a-569842506cd0)
+
 
 **Explanation:**
 - **Model (M):** Handles the data of the application (e.g., `Garment`, `Order`, `User`, and `Playlist` models), ensuring data is correctly stored and retrieved from the database. This includes associating garments with tags and recommending playlists based on those tags.
