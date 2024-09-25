@@ -10,9 +10,8 @@ Hey there! Welcome to the official Zuca Store Wiki. Here you'll find everything 
 We're the amazing trio behind Zuca Store, working hard to bring your closet to life (and maybe even your Spotify playlist 😉).
 
 ## Explore More 🔗
-- [Project Overview](https://github.com/Tozuca05/Zuca/wiki/Home)
-- [Class Diagram & Architecture](https://github.com/Tozuca05/Zuca/wiki/Deliverable)
-- [Class Diagram & Architecture](https://github.com/Tozuca05/Zuca/wiki/Home)
-- [Programming Rules](https://github.com/Tozuca05/Zuca/wiki/Home)
+- [Deliverable](https://github.com/Tozuca05/Zuca/wiki/Deliverable)
+- [Programming Guide](https://github.com/Tozuca05/Zuca/wiki/programming-guide)
+- [Style Guide](https://github.com/Tozuca05/Zuca/wiki/style-guide)
 
 Thanks for stopping by—don’t forget to check out the rest of the pages! 🎉
