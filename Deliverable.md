@@ -8,25 +8,40 @@ Our team identity is represented by the logo above. It symbolizes the spirit of 
 
 ## 2. Final Verbal Model
 **Project Description:**  
-Zuca Store is an online clothing store that aims to offer a seamless shopping experience for customers. The project involves creating a web application that allows users to browse through various clothing products, add items to a shopping cart, and make purchases securely.
+Zuca Store is an online clothing store that not only offers a seamless shopping experience for customers but also enhances it by recommending a playlist based on the tags (styles) of the purchased clothing items. The goal is to integrate music recommendations to create a more personalized and enjoyable shopping experience.
 
 **Scope:**  
-The scope of this project includes developing two main sections: one for end-users (customers) to browse and buy products, and one for administrators to manage the product catalog, process orders, and handle customer inquiries.
+The scope of this project includes developing two main sections: one for end-users (customers) to browse and buy products, and one for administrators to manage the product catalog, process orders, and handle customer inquiries. Additionally, the project involves an innovative feature where playlists are recommended to users based on the tags associated with the clothes in their order.
 
 **Actors Involved:**
-- **Customer (End User):** Can browse the store, add products to the cart, and place orders.
-- **Administrator:** Can manage products (CRUD operations), process orders, and view sales data.
+- **Customer (End User):** Can browse the store, add products to the cart, and place orders. After purchasing, they will receive a music playlist recommendation based on the tags of the garments they purchased.
+- **Administrator:** Can manage products (CRUD operations), process orders, manage playlists, and view sales data.
 
 **Project Benefits:**
 - A smooth and efficient user experience for customers looking to shop for clothing online.
-- A powerful admin panel for managing product inventory and orders efficiently.
+- A unique feature that enhances customer engagement by providing music playlist recommendations linked to the styles and tags of the clothing they buy.
+- A powerful admin panel for managing product inventory, orders, and playlists efficiently.
 
 ## 3. Class Diagram
-Below is the class diagram that represents the core business models of Zuca Store. It focuses on the relationships between models such as `Product`, `Category`, `Order`, `User`, and `Cart`.
+Below is the class diagram that represents the core business models of Zuca Store, focusing on the relationships between models such as `Garment`, `Order`, `User`, and `Playlist`.
 
 ![Class Diagram](path_to_class_diagram_image)
 
 **Main Classes:**
-- **Product:** Represents the clothing items available in the store, including attributes such as name, price, description, and category.
-- **Category:** A way to group products into distinct types (e.g., shirts, pants, accessories).
-- **Order:** Represents
+- **User:** Represents customers and administrators, managing user roles, authentication, and user-specific data such as orders.
+- **Order:** Represents customer orders, including details like total amount, creation date, and the list of items purchased. An order is directly associated with a playlist recommendation.
+- **Item:** Each order contains multiple items (products), including details such as quantity and product.
+- **Garment (Product in database):** Represents the clothing items available in the store, including attributes such as price, description, image, and tag (style/category).
+- **Tag:** Tags classify garments, allowing users to browse or filter based on style or category. Tags are also used to generate playlist recommendations.
+- **Playlist:** Linked to an order, playlists contain music that complements the tags of the garments in the order, enriching the customer's post-purchase experience.
+
+## 4. Architecture Diagram
+The diagram below illustrates the MVC architecture for Zuca Store, showing the interaction between the client, server, and the database.
+
+![Architecture Diagram](path_to_architecture_diagram_image)
+
+**Explanation:**
+- **Model (M):** Handles the data of the application (e.g., `Garment`, `Order`, `User`, and `Playlist` models), ensuring data is correctly stored and retrieved from the database. This includes associating garments with tags and recommending playlists based on those tags.
+- **View (V):** Responsible for displaying the user interface. Customers will see the product listings, their cart, and the playlists generated after purchasing. Administrators will manage the product inventory, orders, and playlists.
+- **Controller (C):** Manages the logic and processes user input. It connects the views to the models and updates both based on user interactions. The controller also handles the logic for playlist generation based on the tags associated with the garments in an order.
+
