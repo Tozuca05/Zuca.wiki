@@ -18,6 +18,7 @@ Make sure **Laravel Pint** is installed as part of your development environment.
 ```bash
 composer require laravel/pint --dev
 
+
 ##3. Running Laravel Pint
 To execute Laravel Pint and automatically fix any formatting issues in your project, run the following command:
 
