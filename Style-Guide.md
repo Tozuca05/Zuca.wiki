@@ -19,7 +19,7 @@ Make sure **Laravel Pint** is installed as part of your development environment.
 composer require laravel/pint --dev
 ```
 
-##3. Running Laravel Pint
+## 3. Running Laravel Pint
 To execute Laravel Pint and automatically fix any formatting issues in your project, run the following command:
 ```bash
 ./vendor/bin/pint
@@ -30,7 +30,7 @@ Laravel Pint will scan your project's PHP files and automatically apply the nece
 ```
 This command will display the files that do not adhere to the coding standards without making any changes.
 
-##4. Code Style Rules
+## 4. Code Style Rules
 The following are some key points from PSR-12 that must be followed across all PHP files in the project:
 
 Use spaces for indentation, not tabs. Each indent level should be 4 spaces.
