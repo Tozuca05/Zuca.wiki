@@ -3,7 +3,7 @@
 Hey there! Welcome to the official Zuca Store Wiki. Here you'll find everything about our online clothing store project that not only makes shopping a breeze but also brings some 🎵groovy vibes with personalized playlist recommendations based on your purchases.
 
 ## Meet the Team 🚀
-- ** Tomás Zuleta Cardona**
+- ** Tomás Zuleta Cardona **
 - **Juan Sebastian Aguilar Carballo**
 - **Santiago Gómez Alzate**
 
