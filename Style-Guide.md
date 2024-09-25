@@ -17,15 +17,17 @@ Make sure **Laravel Pint** is installed as part of your development environment.
 
 ```bash
 composer require laravel/pint --dev
-
+```
 
 ##3. Running Laravel Pint
 To execute Laravel Pint and automatically fix any formatting issues in your project, run the following command:
-
+```bash
 ./vendor/bin/pint
+```
 Laravel Pint will scan your project's PHP files and automatically apply the necessary formatting based on the PSR-12 standard. If you want to see what changes Pint would make without applying them, use the --test flag:
-
+```bash
 ./vendor/bin/pint --test
+```
 This command will display the files that do not adhere to the coding standards without making any changes.
 
 ##4. Code Style Rules
@@ -37,14 +39,11 @@ Lines should not exceed 80 characters whenever possible.
 
 Always use strict typing in your files:
 
-``
-php
-Copiar código
+```php
 declare(strict_types=1);
+```
 Class and function braces should always open on a new line:
-
-php
-Copiar código
+```php
 class Example
 {
     public function test()
@@ -52,4 +51,5 @@ class Example
         // Code here...
     }
 }
+```
 Ensure that there is exactly one blank line between namespace declarations and the first class or function in the file.
