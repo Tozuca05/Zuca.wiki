@@ -11,7 +11,7 @@ We're the amazing trio behind Zuca Store, working hard to bring your closet to l
 
 ## Explore More 🔗
 - [Deliverable](https://github.com/Tozuca05/Zuca/wiki/Deliverable)
-- [Programming Guide](https://github.com/Tozuca05/Zuca/wiki/programming-guide)
+- [Programming Rules](https://github.com/Tozuca05/Zuca/wiki/programming-rules)
 - [Style Guide](https://github.com/Tozuca05/Zuca/wiki/style-guide)
 
 Thanks for stopping by—don’t forget to check out the rest of the pages! 🎉
