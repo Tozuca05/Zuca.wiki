@@ -1,4 +1,4 @@
-## 4. Programming Rules
+# 4. Programming Rules
 
 We establish the following essential programming rules for the Zuca Store project, divided by categories:
 
