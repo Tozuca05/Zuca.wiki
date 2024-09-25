@@ -44,7 +44,7 @@ The diagram below illustrates the MVC architecture for Zuca Store, showing the i
 
 
 **Explanation:**
-- **Model (M):** Handles the data of the application (e.g., `Garment`, `Order`, `User`, and `Playlist` models), ensuring data is correctly stored and retrieved from the database. This includes associating garments with tags and recommending playlists based on those tags.
+- **Model (M):** Handles the data of the application (e.g., `Product`, `Order`, `User`, and `Playlist` models), ensuring data is correctly stored and retrieved from the database. This includes associating garments with tags and recommending playlists based on those tags.
 - **View (V):** Responsible for displaying the user interface. Customers will see the product listings, their cart, and the playlists generated after purchasing. Administrators will manage the product inventory, orders, and playlists.
 - **Controller (C):** Manages the logic and processes user input. It connects the views to the models and updates both based on user interactions. The controller also handles the logic for playlist generation based on the tags associated with the garments in an order.
 
