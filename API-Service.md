@@ -56,13 +56,13 @@ Fetch detailed information about a specific clothing product using its unique ID
 ## Endpoint
 GET /api/products/{id}
 
-<html>
-<body>
-<!--StartFragment--><h4>Query Parameters</h4>
-Parameter | Type | Description | Required
--- | -- | -- | --
-id | Int | ID of the product to retrieve details for. | Yes
+## Query Parameters
+| Parameter | Type | Description                                                     | Required |
+|-----------|------|-----------------------------------------------------------------|----------|
+| `id`      | Int  | Defines the ID number of the product for which we want details. | Yes      |
 
-<!--EndFragment-->
-</body>
-</html>
+---
+
+## Request Example
+```plaintext
+GET http://34.71.100.126/public/api/products/1
