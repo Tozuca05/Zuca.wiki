@@ -1,21 +1,72 @@
-# Programming Rules
-
-We establish the following essential programming rules for the Zuca Store project, divided by categories:
+# Zuca Store Programming Rules
 
 ### Controllers
-- Do not use `echo` in controllers; all controllers should return views, redirect or JSON responses.
-- Keep business logic in controllers and avoid presentation logic.
-- Validations must not go here, they should go in the respective model
+
+- All controllers must specify their return types (View, RedirectResponse, JsonResponse)
+- Controllers should use dependency injection when possible
+- Avoid complex logic in constructors
+- Use union return types when a method can return multiple types (example: `JsonResponse|RedirectResponse`)
+- Use `viewData` as associative array to pass data to views
+- Maintain consistency in viewData keys ('title', 'subtitle', etc.)
+- Use session helpers (`session()->get()`, `session()->put()`)
+- Implement existence verification before accessing session data
+- Clean session data after use when appropriate
+- Use try-catch for specific exceptions
+
+  ```bash
+  // Correct example
+  public function show(string $id): View|RedirectResponse
+  {
+      try {
+          $order = Order::findOrFail($id);
+      } catch (ModelNotFoundException $e) {
+          return redirect()->route('order.index')
+              ->with('error', 'Order not found.');
+      }
+  }
 
 ### Views
-- All views must use Blade as the templating engine.
-- All views should extend from the `layouts.app` layout to maintain a consistent structure.
-- Avoid opening and closing PHP tags (`<?php ... ?>`) within views; use Blade syntax directly.
+
+- Use directory structure `resources/views/controllerName/`
+- Maintain consistency in blade file naming
+- Implement reusable layouts
+- Use Blade directives instead of pure PHP
+- Implement yields for dynamic content
+- Use includes for reusable components
+- Use `__()` helper for all static texts
+- Organize translations by context in separate files
+- Maintain consistency in translation keys
+
+  ```bash
+  {{-- Correct example --}}
+  <h1>{{ __('product.title') }}</h1>
+
+  {{-- Avoid --}}
+  <h1>Products List</h1>
 
 ### Models
-- Establish relationships between tables coherently using Eloquent ORM (e.g., `hasMany`, `belongsTo`).
-- Follow a consistent naming convention for models and their attributes.
+
+- Implement getters and setters for all attributes
+- Use specific return types for methods
+- Define relationships using clear and descriptive methods
+- Name relationships descriptively and consistently
+- Use eager loading when necessary to avoid N+1
+- Implement scope queries for common queries
+
+  ```bash
+  // Correct example
+  public function getItems(): HasMany
+  {
+      return $this->hasMany(Item::class);
+  }
 
 ### Routes
 - All routes must be associated with controllers, following the RESTful pattern.
 - Use named routes to facilitate usage in views and avoid hardcoding URLs.
+
+  ```bash
+  // Correct example
+  public function getItems(): HasMany
+  {
+      return $this->hasMany(Item::class);
+  }
