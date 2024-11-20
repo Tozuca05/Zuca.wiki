@@ -11,7 +11,7 @@ This API provides access to clothing store data, enabling integration with exter
 
 ## Endpoints
 
-### 1. Get All Products in Stock
+## Get All Products in Stock
 #### Description
 Retrieve a list of clothing products available in stock. Only items with a stock quantity greater than zero will be returned.
 
@@ -42,9 +42,9 @@ GET http://34.95.217.80/public/api/products
 ]
 ```
 
-# Product Details
+## Product Details
 
-## Description
+### Description
 Fetch detailed information about a specific clothing product using its unique ID.
 
 
@@ -52,17 +52,17 @@ Fetch detailed information about a specific clothing product using its unique ID
 ***
 
 
-## Endpoint
+### Endpoint
 GET /api/products/{id}
 
-## Query Parameters
+### Query Parameters
 | Parameter | Type | Description                                                     | Required |
 |-----------|------|-----------------------------------------------------------------|----------|
 | `id`      | Int  | Defines the ID number of the product for which we want details. | Yes      |
 
 ---
 
-## Request Example
+### Request Example
 ```plaintext
 GET http://34.95.217.80/public/api/products/1
 ```
