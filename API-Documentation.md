@@ -28,16 +28,16 @@ GET http://34.95.217.80/public/api/products
         "name": "Blue Denim Jacket",
         "description": "Classic denim jacket with button closure",
         "price": 45000,
-        "stock_quantity": 15,
-        "url": "http://34.95.217.80/public/api/products/1"
+        "stock": 15,
+        "link": "http://34.95.217.80/public/products/1"
     },
     {
         "id": 2,
         "name": "Red Cotton T-Shirt",
         "description": "Comfortable cotton t-shirt",
         "price": 20000,
-        "stock_quantity": 30,
-        "url": "http://34.95.217.80/public/api/products/2"
+        "stock": 30,
+        "link": "http://34.95.217.80/public/products/2"
     }
 ]
 ```
