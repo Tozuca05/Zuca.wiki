@@ -61,12 +61,10 @@
   }
 
 ### Routes
-- All routes must be associated with controllers, following the RESTful pattern.
-- Use named routes to facilitate usage in views and avoid hardcoding URLs.
+- Each route must be associated with an alias. This alias should be defined in the following format: 'controllerName.controllerMethod'.
+- Each route must be associated with a controller method.
+- Routes must not have application logic in them.
+- Each route must be defined with string-based reference exclusively. For example:
 
   ```bash
-  // Correct example
-  public function getItems(): HasMany
-  {
-      return $this->hasMany(Item::class);
-  }
+  Route::get('/products', 'App\Http\Controllers\ProductController@index')->name('product.index');
