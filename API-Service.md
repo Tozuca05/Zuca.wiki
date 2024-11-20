@@ -74,14 +74,10 @@ You can interact with the API using:
 [Postman](https://www.postman.com/) for testing requests.
 cURL for command-line usage.
 Integration into your code using any programming language.
-## 2. Example Request with cURL
-bash
-Copiar código
-curl -X GET http://example.com/api/products
-## 3. Handle API Responses
+## 2. Handle API Responses
 Successful Response: Status 200 with JSON data.
 Error Handling: Verify the endpoint URL and query parameters.
-## 4. Example PHP Integration
+## 3. Example PHP Integration
 php
 Copiar código
 ```php
