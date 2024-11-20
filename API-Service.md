@@ -66,3 +66,61 @@ GET /api/products/{id}
 ## Request Example
 ```plaintext
 GET http://34.71.100.126/public/api/products/1
+```
+# How to Use the API
+## 1. Setup an HTTP Client
+You can interact with the API using:
+
+[Postman](https://www.postman.com/) for testing requests.
+cURL for command-line usage.
+Integration into your code using any programming language.
+## 2. Example Request with cURL
+bash
+Copiar código
+curl -X GET http://example.com/api/products
+## 3. Handle API Responses
+Successful Response: Status 200 with JSON data.
+Error Handling: Verify the endpoint URL and query parameters.
+## 4. Example PHP Integration
+php
+Copiar código
+```php
+<?php
+use Illuminate\Support\Facades\Http;
+    // URL of the external API
+    $apiUrl = 'http://pawtopia.sytes.net/api/products';
+
+    // Make the API request
+    $response = Http::get($apiUrl);
+
+    // Check if the request was successful
+    if ($response->successful()) {
+        $partnerProducts = $response->json();
+    } else {
+        // Handle the error if the request fails
+        $partnerProducts = [];
+        // You can add error messages or logs here
+    }
+
+    $viewData = [];
+    $viewData['partnerProducts'] = $partnerProducts;  
+```
+Then you can used it like this (example using Laravel)
+```php
+    @foreach ($viewData["partnerProducts"] as $product)
+        <div class="col-md-4 col-lg-3 mb-2">
+            <div class="card product-card">
+                <div class="card-footer text-center">
+                    <strong>{{ $product['name'] }}</strong>
+                </div>
+                <img src="{{ $product['image'] }}" class="card-img-top" alt="{{ $product['name'] }}">
+                <div class="card-body text-center">
+                    <a href="{{ $product['link'] }}" class="btn btn-primary" target="_blank">View Product</a>
+                </div>
+                <div class="card-footer text-center">
+                    <strong>Price: ${{ number_format($product['price'], 2) }}</strong>
+                </div>
+            </div>
+        </div>
+    @endforeach
+```
