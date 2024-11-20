@@ -1,5 +1,4 @@
-# API Documentation
-
+# Description
 ## Overview
 This API provides access to clothing store data, enabling integration with external applications. The API supports fetching details about products in stock, including product names, prices, descriptions, and stock quantities. Responses are in JSON format for easy consumption.
 
