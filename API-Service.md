@@ -6,7 +6,7 @@ This API provides access to clothing store data, enabling integration with exter
 ---
 
 ## Base URL
-`http://example.com/api/products`
+`http://34.95.217.80/public/api/products`
 
 ---
 
@@ -21,7 +21,7 @@ Retrieve a list of clothing products available in stock. Only items with a stock
 
 #### Example Request
 ```plaintext
-GET http://example.com/api/products
+GET http://34.95.217.80/public/api/products
 
 [
     {
@@ -30,7 +30,7 @@ GET http://example.com/api/products
         "description": "Classic denim jacket with button closure",
         "price": 45000,
         "stock_quantity": 15,
-        "url": "http://example.com/products/1"
+        "url": "http://34.95.217.80/public/api/products/1"
     },
     {
         "id": 2,
@@ -38,7 +38,7 @@ GET http://example.com/api/products
         "description": "Comfortable cotton t-shirt",
         "price": 20000,
         "stock_quantity": 30,
-        "url": "http://example.com/products/2"
+        "url": "http://34.95.217.80/public/api/products/2"
     }
 ]
 ```
@@ -65,7 +65,7 @@ GET /api/products/{id}
 
 ## Request Example
 ```plaintext
-GET http://34.71.100.126/public/api/products/1
+GET http://34.95.217.80/public/api/products/1
 ```
 # How to Use the API
 ## 1. Setup an HTTP Client
@@ -88,7 +88,7 @@ Copiar código
 <?php
 use Illuminate\Support\Facades\Http;
     // URL of the external API
-    $apiUrl = 'http://pawtopia.sytes.net/api/products';
+    $apiUrl = 'http://34.95.217.80/public/api/products';
 
     // Make the API request
     $response = Http::get($apiUrl);
@@ -113,7 +113,9 @@ Then you can used it like this (example using Laravel)
                 <div class="card-footer text-center">
                     <strong>{{ $product['name'] }}</strong>
                 </div>
-                <img src="{{ $product['image'] }}" class="card-img-top" alt="{{ $product['name'] }}">
+                <div class="card-footer text-center">
+                    <strong>{{ $product['stock'] }}</strong>
+                </div>
                 <div class="card-body text-center">
                     <a href="{{ $product['link'] }}" class="btn btn-primary" target="_blank">View Product</a>
                 </div>
