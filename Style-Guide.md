@@ -53,3 +53,5 @@ class Example
 }
 ```
 Ensure that there is exactly one blank line between namespace declarations and the first class or function in the file.
+
+Put this command before push to git!!
