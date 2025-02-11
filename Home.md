@@ -5,7 +5,7 @@ Hey there! Welcome to the official Zuca Store Wiki. Here you'll find everything 
 ## Meet the Team 🚀
 - **Tomás Zuleta Cardona**
 - **Juan Sebastian Aguilar Carballo**
-- **Santiago Gómez Alzate**
+- **Santiago Gómez Alzate**🔭
 
 We're the amazing trio behind Zuca Store, working hard to bring your closet to life (and maybe even your Spotify playlist 😉).
 
